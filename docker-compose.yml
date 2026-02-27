@@ -1,0 +1,16 @@
+services:
+  data-agent:
+    build: .
+    container_name: data-agent
+    ports:
+      - "8501:8501"
+    volumes:
+      # Mount your data folder so the DuckDB database persists
+      - ./data:/app/data
+      # Mount raw CSV files for ingestion (optional - put files here)
+      - ./data/raw:/app/data/raw
+    env_file:
+      - .env
+    environment:
+      - STREAMLIT_SERVER_MAX_UPLOAD_SIZE=5000
+    restart: unless-stopped

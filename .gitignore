@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# Database (too large for GitHub)
+data/processed/*.duckdb
+data/logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp scripts
+_check_models.py
+exec_queries.py
+python/

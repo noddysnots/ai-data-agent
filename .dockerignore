@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+data/processed/*.duckdb
+data/logs/
+*.log
+.env
+_check_models.py
+exec_queries.py
+setup.ps1
+SETUP.md
+README.md
+python/

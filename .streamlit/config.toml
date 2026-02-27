@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 5000
+headless = true
+
+[browser]
+gatherUsageStats = false
